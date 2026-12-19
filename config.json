@@ -1,0 +1,48 @@
+{
+  "streaming": {
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "host": "vivarium.st",
+    "listed_on": "https://fmhy.net/video#streaming-sites"
+  },
+  "onepiece": {
+    "chapter": "1202",
+    "title": "Chapitre 1202",
+    "url": "https://opiecescans.com/manga/one-piece-scan-vf-chapter-1202/",
+    "source": "opiecescans.com"
+  },
+  "reco": {
+    "name": "JustWatch",
+    "title": "Films & séries",
+    "url": "https://www.justwatch.com/ch",
+    "note": "Ou regarder en Suisse"
+  },
+  "news": [
+    {
+      "source": "TDG",
+      "title": "Fête du 31 décembre: Genève met le «cap sur 2027» depuis les quais",
+      "url": "https://www.tdg.ch/geneve-le-reveillon-2027-se-fete-au-bord-du-lac-329291278335"
+    },
+    {
+      "source": "TDG",
+      "title": "Piratage informatique: Un abonné SIG sur vingt touché par un vol de ses données",
+      "url": "https://www.tdg.ch/sig-un-abonne-sur-vingt-touche-par-un-vol-de-donnees-647015524985"
+    },
+    {
+      "source": "TDG",
+      "title": "Une pointe d’humour: C’est samedi, c’est Bob",
+      "url": "https://www.tdg.ch/humour-cest-samedi-cest-bob-110871284526"
+    },
+    {
+      "source": "TDG",
+      "title": "Budget cantonal genevois: Genève vote son budget 2027 avec 537 millions de déficit",
+      "url": "https://www.tdg.ch/budget-geneve-adopte-ses-finances-2027-de-justesse-955474864251"
+    },
+    {
+      "source": "TDG",
+      "title": "École à Genève: Un élève du Collège Saint-Louis transporté dans un état grave aux HUG",
+      "url": "https://www.tdg.ch/college-saint-louis-un-eleve-heliporte-aux-hug-apres-un-jeu-158873793704"
+    }
+  ],
+  "updated_at": "2026-12-19T13:59:19+01:00"
+}
