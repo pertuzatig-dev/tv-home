@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Vol à Genève: Il s’arrête pour aider un homme, qui lui vole sa voiture",
+      "url": "https://www.tdg.ch/geneve-il-sarrete-pour-aider-un-homme-et-se-fait-voler-sa-voiture-335970145291"
+    },
+    {
+      "source": "TDG",
       "title": "Trafic CFF: Le trafic ferroviaire fortement restreint entre Lausanne et Genève",
       "url": "https://www.tdg.ch/cff-trafic-ferroviaire-restreint-entre-lausanne-et-geneve-821921758098"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Fête du 31 décembre: Genève met le «cap sur 2027» depuis les quais",
       "url": "https://www.tdg.ch/geneve-le-reveillon-2027-se-fete-au-bord-du-lac-329291278335"
-    },
-    {
-      "source": "TDG",
-      "title": "Piratage informatique: Un abonné SIG sur vingt touché par un vol de ses données",
-      "url": "https://www.tdg.ch/sig-un-abonne-sur-vingt-touche-par-un-vol-de-donnees-647015524985"
     }
   ],
-  "updated_at": "2026-12-20T12:12:44+01:00"
+  "updated_at": "2026-12-20T12:58:54+01:00"
 }
