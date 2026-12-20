@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Nage hivernale à Genève: Un nombre record de givrés pour la Coupe de Noël 2026",
+      "url": "https://www.tdg.ch/un-nombre-record-de-givres-pour-la-coupe-de-noel-2026-494130429468"
+    },
+    {
+      "source": "TDG",
       "title": "Fête du 31 décembre: Genève met le «cap sur 2027» depuis les quais",
       "url": "https://www.tdg.ch/geneve-le-reveillon-2027-se-fete-au-bord-du-lac-329291278335"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Budget cantonal genevois: Genève vote son budget 2027 avec 537 millions de déficit",
       "url": "https://www.tdg.ch/budget-geneve-adopte-ses-finances-2027-de-justesse-955474864251"
-    },
-    {
-      "source": "TDG",
-      "title": "École à Genève: Un élève du Collège Saint-Louis transporté dans un état grave aux HUG",
-      "url": "https://www.tdg.ch/college-saint-louis-un-eleve-heliporte-aux-hug-apres-un-jeu-158873793704"
     }
   ],
-  "updated_at": "2026-12-20T01:23:30+01:00"
+  "updated_at": "2026-12-20T08:10:47+01:00"
 }
