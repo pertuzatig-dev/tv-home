@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Trafic CFF: Le trafic ferroviaire interrompu entre Lausanne et Genève ce dimanche matin",
+      "url": "https://www.tdg.ch/cff-le-trafic-interrompu-entre-lausanne-et-geneve-821921758098"
+    },
+    {
+      "source": "TDG",
       "title": "Immobilier en France voisine: Aux portes de Genève, ce château médiéval vient d’être racheté pour sauver une ferme",
       "url": "https://www.tdg.ch/annemasse-lagglomeration-achete-un-chateau-du-xvie-siecle-918453113207"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Piratage informatique: Un abonné SIG sur vingt touché par un vol de ses données",
       "url": "https://www.tdg.ch/sig-un-abonne-sur-vingt-touche-par-un-vol-de-donnees-647015524985"
-    },
-    {
-      "source": "TDG",
-      "title": "Une pointe d’humour: C’est samedi, c’est Bob",
-      "url": "https://www.tdg.ch/humour-cest-samedi-cest-bob-110871284526"
     }
   ],
-  "updated_at": "2026-12-20T08:41:02+01:00"
+  "updated_at": "2026-12-20T10:11:38+01:00"
 }
