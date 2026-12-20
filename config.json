@@ -20,8 +20,8 @@
   "news": [
     {
       "source": "TDG",
-      "title": "Trafic CFF: Le trafic ferroviaire totalement interrompu entre Lausanne et Genève",
-      "url": "https://www.tdg.ch/cff-trafic-totalement-interrompu-entre-lausanne-et-geneve-821921758098"
+      "title": "Trafic CFF: Le trafic ferroviaire est restreint entre Lausanne et Genève",
+      "url": "https://www.tdg.ch/cff-trafic-ferroviaire-restreint-entre-lausanne-et-geneve-821921758098"
     },
     {
       "source": "TDG",
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/sig-un-abonne-sur-vingt-touche-par-un-vol-de-donnees-647015524985"
     }
   ],
-  "updated_at": "2026-12-20T10:41:53+01:00"
+  "updated_at": "2026-12-20T11:27:12+01:00"
 }
