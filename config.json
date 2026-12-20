@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "Vivarium",
-    "url": "https://vivarium.st/",
-    "host": "vivarium.st",
+    "name": "ArrowTV",
+    "url": "https://arrowtv.net/",
+    "host": "arrowtv.net",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/college-saint-louis-un-eleve-heliporte-aux-hug-apres-un-jeu-158873793704"
     }
   ],
-  "updated_at": "2026-12-19T13:59:19+01:00"
+  "updated_at": "2026-12-20T01:23:30+01:00"
 }
