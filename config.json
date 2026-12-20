@@ -20,12 +20,12 @@
   "news": [
     {
       "source": "TDG",
-      "title": "Trafic CFF: Le trafic ferroviaire interrompu entre Lausanne et Genève ce dimanche matin",
-      "url": "https://www.tdg.ch/cff-le-trafic-interrompu-entre-lausanne-et-geneve-821921758098"
+      "title": "Trafic CFF: Le trafic ferroviaire totalement interrompu entre Lausanne et Genève",
+      "url": "https://www.tdg.ch/cff-trafic-totalement-interrompu-entre-lausanne-et-geneve-821921758098"
     },
     {
       "source": "TDG",
-      "title": "Immobilier en France voisine: Aux portes de Genève, ce château médiéval vient d’être racheté pour sauver une ferme",
+      "title": "Immobilier en France voisine: Annemasse Agglo rachète un château pour préserver une exploitation agricole",
       "url": "https://www.tdg.ch/annemasse-lagglomeration-achete-un-chateau-du-xvie-siecle-918453113207"
     },
     {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/sig-un-abonne-sur-vingt-touche-par-un-vol-de-donnees-647015524985"
     }
   ],
-  "updated_at": "2026-12-20T10:11:38+01:00"
+  "updated_at": "2026-12-20T10:41:53+01:00"
 }
