@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Solidarité genevoise: À la Servette, une panne d’ascenseur fait naître un marché de Noël",
+      "url": "https://www.tdg.ch/geneve-un-marche-de-noel-solidaire-a-la-servette-807473071276"
+    },
+    {
+      "source": "TDG",
       "title": "Vol à Genève: Il s’arrête pour aider un homme, qui lui vole sa voiture",
       "url": "https://www.tdg.ch/geneve-il-sarrete-pour-aider-un-homme-et-se-fait-voler-sa-voiture-335970145291"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Nage hivernale à Genève: Un nombre record de givrés pour la Coupe de Noël 2026",
       "url": "https://www.tdg.ch/un-nombre-record-de-givres-pour-la-coupe-de-noel-2026-494130429468"
-    },
-    {
-      "source": "TDG",
-      "title": "Fête du 31 décembre: Genève met le «cap sur 2027» depuis les quais",
-      "url": "https://www.tdg.ch/geneve-le-reveillon-2027-se-fete-au-bord-du-lac-329291278335"
     }
   ],
-  "updated_at": "2026-12-20T15:14:58+01:00"
+  "updated_at": "2026-12-20T20:17:22+01:00"
 }
