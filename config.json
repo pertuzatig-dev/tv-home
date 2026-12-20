@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Immobilier en France voisine: Aux portes de Genève, ce château médiéval vient d’être racheté pour sauver une ferme",
+      "url": "https://www.tdg.ch/annemasse-lagglomeration-achete-un-chateau-du-xvie-siecle-918453113207"
+    },
+    {
+      "source": "TDG",
       "title": "Nage hivernale à Genève: Un nombre record de givrés pour la Coupe de Noël 2026",
       "url": "https://www.tdg.ch/un-nombre-record-de-givres-pour-la-coupe-de-noel-2026-494130429468"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Une pointe d’humour: C’est samedi, c’est Bob",
       "url": "https://www.tdg.ch/humour-cest-samedi-cest-bob-110871284526"
-    },
-    {
-      "source": "TDG",
-      "title": "Budget cantonal genevois: Genève vote son budget 2027 avec 537 millions de déficit",
-      "url": "https://www.tdg.ch/budget-geneve-adopte-ses-finances-2027-de-justesse-955474864251"
     }
   ],
-  "updated_at": "2026-12-20T08:10:47+01:00"
+  "updated_at": "2026-12-20T08:41:02+01:00"
 }
