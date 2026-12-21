@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Santé à Genève: Une cliente dénonce des brûlures internes après un peeling à l’acide",
+      "url": "https://www.tdg.ch/geneve-une-cliente-denonce-des-brulures-internes-apres-un-peeling-a-lacide-487711210971"
+    },
+    {
+      "source": "TDG",
       "title": "Solidarité genevoise: À la Servette, une panne d’ascenseur fait naître un marché de Noël",
       "url": "https://www.tdg.ch/geneve-un-marche-de-noel-solidaire-a-la-servette-807473071276"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Immobilier en France voisine: Annemasse Agglo rachète un château pour préserver une exploitation agricole",
       "url": "https://www.tdg.ch/annemasse-lagglomeration-achete-un-chateau-du-xvie-siecle-918453113207"
-    },
-    {
-      "source": "TDG",
-      "title": "Nage hivernale à Genève: Un nombre record de givrés pour la Coupe de Noël 2026",
-      "url": "https://www.tdg.ch/un-nombre-record-de-givres-pour-la-coupe-de-noel-2026-494130429468"
     }
   ],
-  "updated_at": "2026-12-21T01:20:00+01:00"
+  "updated_at": "2026-12-21T06:37:46+01:00"
 }
