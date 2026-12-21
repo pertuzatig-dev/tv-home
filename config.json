@@ -20,6 +20,16 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Tradition de Noël: Un champion du panettone aux Eaux-Vives",
+      "url": "https://www.tdg.ch/panettone-un-champion-italien-les-fabrique-aux-eaux-vives-158362331355"
+    },
+    {
+      "source": "TDG",
+      "title": "Soins hospitaliers à Genève: Une panne informatique perturbe les blocs opératoires des HUG",
+      "url": "https://www.tdg.ch/hug-une-panne-informatique-perturbe-les-blocs-operatoires-835220857599"
+    },
+    {
+      "source": "TDG",
       "title": "Ça roule!: Alcool au volant: Suisse-France, même combat",
       "url": "https://www.tdg.ch/alcool-au-volant-les-limites-legales-en-suisse-et-en-france-702575153623"
     },
@@ -32,17 +42,7 @@
       "source": "TDG",
       "title": "Faux policiers/banquiers: Mi-coursiers, mi-escrocs, ils mettent la justice sous pression",
       "url": "https://www.tdg.ch/faux-policiers-geneve-submergee-par-les-escroqueries-396030522847"
-    },
-    {
-      "source": "TDG",
-      "title": "Santé à Genève: Une cliente dénonce des brûlures internes après un peeling à l’acide",
-      "url": "https://www.tdg.ch/geneve-une-cliente-denonce-des-brulures-internes-apres-un-peeling-a-lacide-487711210971"
-    },
-    {
-      "source": "TDG",
-      "title": "Solidarité genevoise: À la Servette, une panne d’ascenseur fait naître un marché de Noël",
-      "url": "https://www.tdg.ch/geneve-un-marche-de-noel-solidaire-a-la-servette-807473071276"
     }
   ],
-  "updated_at": "2026-12-21T10:39:56+01:00"
+  "updated_at": "2026-12-21T11:10:23+01:00"
 }
