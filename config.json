@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Braquage à Genève: La boutique achatdor.ch a été cambriolée au Grand-Saconnex",
+      "url": "https://www.tdg.ch/grand-saconnex-la-boutique-achatdor-ch-a-ete-cambriolee-246912977135"
+    },
+    {
+      "source": "TDG",
       "title": "Animation hivernale: À Genève, le marché de Noël a attiré près d’un demi-million de visiteurs",
       "url": "https://www.tdg.ch/geneve-pres-dun-demi-million-de-visiteurs-au-marche-de-noel-522833321516"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Hôpitaux universitaires de Genève: Après la panne informatique, les opérations non urgentes reprennent aux HUG",
       "url": "https://www.tdg.ch/hug-les-operations-non-urgentes-reprennent-apres-la-panne-346479658449"
-    },
-    {
-      "source": "TDG",
-      "title": "Genève internationale: Entre IA et économies d’échelle, ONG et agences onusiennes poursuivent leur cure d’amaigrissement",
-      "url": "https://www.tdg.ch/geneve-internationale-lia-aide-a-surmonter-la-crise-783657578299"
     }
   ],
-  "updated_at": "2026-12-22T12:15:19+01:00"
+  "updated_at": "2026-12-22T14:46:17+01:00"
 }
