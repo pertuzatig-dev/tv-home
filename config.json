@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "On vous répond!: «Pourquoi les tapis roulants de la gare de Champel sont-ils souvent en panne?»",
+      "url": "https://www.tdg.ch/champel-les-tapis-roulants-de-la-gare-souvent-en-panne-531403100719"
+    },
+    {
+      "source": "TDG",
       "title": "Décision du Tribunal fédéral: La Suisse confirme le renvoi d’un homme homosexuel vers le Sénégal",
       "url": "https://www.tdg.ch/tribunal-federal-un-homosexuel-sera-renvoye-au-senegal-428956430995"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Encre bleue: Galoche passionnée dans un passage glauque",
       "url": "https://www.tdg.ch/encre-bleue-galoche-passionnee-dans-un-passage-glauque-254147614590"
-    },
-    {
-      "source": "TDG",
-      "title": "Réforme fédérale: Le parcours du permis de conduire change et inquiète des moniteurs genevois",
-      "url": "https://www.tdg.ch/permis-une-reforme-federale-inquiete-des-auto-ecoles-701477077163"
     }
   ],
-  "updated_at": "2026-12-22T16:17:01+01:00"
+  "updated_at": "2026-12-22T16:47:21+01:00"
 }
