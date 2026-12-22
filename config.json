@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Genève internationale: Entre IA et économies d’échelle, ONG et agences onusiennes poursuivent leur cure d’amaigrissement",
+      "url": "https://www.tdg.ch/geneve-internationale-lia-aide-a-surmonter-la-crise-783657578299"
+    },
+    {
+      "source": "TDG",
       "title": "Distinction à Genève: Un prix national récompense la renaturation de la Drize",
       "url": "https://www.tdg.ch/drize-la-renaturation-de-la-riviere-recompensee-par-un-prix-288523848859"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Pollution aux hydrocarbures: Genève appelle à la prudence aux abords de l’Arve et du Rhône",
       "url": "https://www.tdg.ch/geneve-larve-polluee-aux-hydrocarbures-depuis-la-haute-savoie-204645893971"
-    },
-    {
-      "source": "TDG",
-      "title": "Dessin du 22 décembre: Grosse panne informatique aux HUG",
-      "url": "https://www.tdg.ch/hug-une-grosse-panne-informatique-frappe-lhopital-genevois-948046309547"
     }
   ],
-  "updated_at": "2026-12-22T07:43:17+01:00"
+  "updated_at": "2026-12-22T08:13:32+01:00"
 }
