@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Pollution aux hydrocarbures: Genève lève son dispositif après la pollution de l’Arve",
+      "url": "https://www.tdg.ch/arve-la-pollution-aux-hydrocarbures-est-maitrisee-708003864046"
+    },
+    {
+      "source": "TDG",
       "title": "On vous répond!: «Pourquoi les tapis roulants de la gare de Champel sont-ils souvent en panne?»",
       "url": "https://www.tdg.ch/champel-les-tapis-roulants-de-la-gare-souvent-en-panne-531403100719"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Animation hivernale: À Genève, le marché de Noël a attiré près d’un demi-million de visiteurs",
       "url": "https://www.tdg.ch/geneve-pres-dun-demi-million-de-visiteurs-au-marche-de-noel-522833321516"
-    },
-    {
-      "source": "TDG",
-      "title": "Encre bleue: Galoche passionnée dans un passage glauque",
-      "url": "https://www.tdg.ch/encre-bleue-galoche-passionnee-dans-un-passage-glauque-254147614590"
     }
   ],
-  "updated_at": "2026-12-22T16:47:21+01:00"
+  "updated_at": "2026-12-22T18:18:02+01:00"
 }
