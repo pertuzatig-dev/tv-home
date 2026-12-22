@@ -1,8 +1,8 @@
 {
   "streaming": {
     "name": "Movy",
-    "url": "https://www.movy.sx/",
-    "host": "movy.sx",
+    "url": "http://movy.sc/",
+    "host": "movy.sc",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/geneve-deces-apres-un-accident-avec-un-poids-lourd-301535334495"
     }
   ],
-  "updated_at": "2026-12-22T01:25:33+01:00"
+  "updated_at": "2026-12-22T05:42:23+01:00"
 }
