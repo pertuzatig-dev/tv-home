@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Hôpitaux universitaires de Genève: Après la panne informatique, les opérations non urgentes reprennent aux HUG",
+      "url": "https://www.tdg.ch/hug-les-operations-non-urgentes-reprennent-apres-la-panne-346479658449"
+    },
+    {
+      "source": "TDG",
       "title": "Genève internationale: Entre IA et économies d’échelle, ONG et agences onusiennes poursuivent leur cure d’amaigrissement",
       "url": "https://www.tdg.ch/geneve-internationale-lia-aide-a-surmonter-la-crise-783657578299"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Superprofits pétro-gaziers: Des milliards de dividendes pour les «traders» de Trafigura",
       "url": "https://www.tdg.ch/trafigura-des-bonus-records-pour-les-traders-genevois-272593063857"
-    },
-    {
-      "source": "TDG",
-      "title": "Pollution aux hydrocarbures: Genève appelle à la prudence aux abords de l’Arve et du Rhône",
-      "url": "https://www.tdg.ch/geneve-larve-polluee-aux-hydrocarbures-depuis-la-haute-savoie-204645893971"
     }
   ],
-  "updated_at": "2026-12-22T08:13:32+01:00"
+  "updated_at": "2026-12-22T09:59:13+01:00"
 }
