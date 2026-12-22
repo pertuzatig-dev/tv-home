@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Décision du Tribunal fédéral: La Suisse confirme le renvoi d’un homme homosexuel vers le Sénégal",
+      "url": "https://www.tdg.ch/tribunal-federal-un-homosexuel-sera-renvoye-au-senegal-428956430995"
+    },
+    {
+      "source": "TDG",
       "title": "Braquage à Genève: La boutique achatdor.ch a été cambriolée au Grand-Saconnex",
       "url": "https://www.tdg.ch/grand-saconnex-la-boutique-achatdor-ch-a-ete-cambriolee-246912977135"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Réforme fédérale: Le parcours du permis de conduire change et inquiète des moniteurs genevois",
       "url": "https://www.tdg.ch/permis-une-reforme-federale-inquiete-des-auto-ecoles-701477077163"
-    },
-    {
-      "source": "TDG",
-      "title": "Hôpitaux universitaires de Genève: Panne aux HUG: «Une seule pièce défectueuse peut provoquer une réaction en chaîne»",
-      "url": "https://www.tdg.ch/hug-les-operations-non-urgentes-reprennent-apres-la-panne-346479658449"
     }
   ],
-  "updated_at": "2026-12-22T16:01:50+01:00"
+  "updated_at": "2026-12-22T16:17:01+01:00"
 }
