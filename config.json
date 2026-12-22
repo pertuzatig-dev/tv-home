@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Justice genevoise: Deux arrestations après un home-jacking à Onex: la victime témoigne",
+      "url": "https://www.tdg.ch/onex-deux-arrestations-apres-un-home-jacking-520948329254"
+    },
+    {
+      "source": "TDG",
       "title": "Superprofits pétro-gaziers: Des milliards de dividendes pour les «traders» de Trafigura",
       "url": "https://www.tdg.ch/trafigura-des-bonus-records-pour-les-traders-genevois-272593063857"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Financement uniforme des prestations: «Les cantons ne doivent pas être les bancomats des assureurs»",
       "url": "https://www.tdg.ch/efas-pierre-maudet-craint-un-transfert-de-charges-143536008817"
-    },
-    {
-      "source": "TDG",
-      "title": "Drame à Genève: Percutée par un poids lourd, une octogénaire a succombé à ses blessures",
-      "url": "https://www.tdg.ch/geneve-deces-apres-un-accident-avec-un-poids-lourd-301535334495"
     }
   ],
-  "updated_at": "2026-12-22T05:42:23+01:00"
+  "updated_at": "2026-12-22T07:13:01+01:00"
 }
