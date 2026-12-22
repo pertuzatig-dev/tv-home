@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Réforme fédérale: Le parcours du permis de conduire change et inquiète des moniteurs genevois",
+      "url": "https://www.tdg.ch/permis-une-reforme-federale-inquiete-des-auto-ecoles-701477077163"
+    },
+    {
+      "source": "TDG",
       "title": "Hôpitaux universitaires de Genève: Après la panne informatique, les opérations non urgentes reprennent aux HUG",
       "url": "https://www.tdg.ch/hug-les-operations-non-urgentes-reprennent-apres-la-panne-346479658449"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Justice genevoise: Deux arrestations après un home-jacking à Onex: la victime témoigne",
       "url": "https://www.tdg.ch/onex-deux-arrestations-apres-un-home-jacking-520948329254"
-    },
-    {
-      "source": "TDG",
-      "title": "Superprofits pétro-gaziers: Des milliards de dividendes pour les «traders» de Trafigura",
-      "url": "https://www.tdg.ch/trafigura-des-bonus-records-pour-les-traders-genevois-272593063857"
     }
   ],
-  "updated_at": "2026-12-22T09:59:13+01:00"
+  "updated_at": "2026-12-22T11:14:46+01:00"
 }
