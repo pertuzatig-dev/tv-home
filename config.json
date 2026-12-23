@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Autoroute du Chablais: L’A412 s’offre une trêve de Noël après 65 hectares de forêt défrichés",
+      "url": "https://www.tdg.ch/a412-le-chantier-de-lautoroute-en-pause-pour-les-fetes-676907791682"
+    },
+    {
+      "source": "TDG",
       "title": "Dans des enseignes genevoises: Sur les badges des employés de Migros, des drapeaux qui interrogent",
       "url": "https://www.tdg.ch/migros-des-drapeaux-sur-les-badges-font-debat-356268111100"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Santé numérique: À Genève, une IA a appelé le 144 à la place de deux patients",
       "url": "https://www.tdg.ch/geneve-une-ia-a-appele-le-144-a-la-place-de-deux-patients-515638910296"
-    },
-    {
-      "source": "TDG",
-      "title": "École à Genève: Après la grave chute d’un élève, le Collège Saint-Louis renforce la surveillance",
-      "url": "https://www.tdg.ch/college-saint-louis-surveillance-renforcee-apres-la-chute-grave-dun-eleve-885500911088"
     }
   ],
-  "updated_at": "2026-12-23T09:24:27+01:00"
+  "updated_at": "2026-12-23T11:25:15+01:00"
 }
