@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Dans des enseignes genevoises: Sur les badges des employés de la Migros, des drapeaux qui interrogent",
+      "url": "https://www.tdg.ch/migros-des-drapeaux-sur-les-badges-font-debat-356268111100"
+    },
+    {
+      "source": "TDG",
       "title": "Département de l’instruction publique: École genevoise: fronde des directeurs du Cycle et du primaire",
       "url": "https://www.tdg.ch/geneve-les-directeurs-decoles-se-rebellent-contre-leur-chef-766447259024"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "École à Genève: Après la grave chute d’un élève, le Collège Saint-Louis renforce la surveillance",
       "url": "https://www.tdg.ch/college-saint-louis-surveillance-renforcee-apres-la-chute-grave-dun-eleve-885500911088"
-    },
-    {
-      "source": "TDG",
-      "title": "Pollution aux hydrocarbures: Genève lève son dispositif après la pollution de l’Arve",
-      "url": "https://www.tdg.ch/arve-la-pollution-aux-hydrocarbures-est-maitrisee-708003864046"
     }
   ],
-  "updated_at": "2026-12-23T07:08:25+01:00"
+  "updated_at": "2026-12-23T08:39:03+01:00"
 }
