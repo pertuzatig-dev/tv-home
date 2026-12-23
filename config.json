@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Conflit à Genève: Les organisateurs du marché de Noël accusés de contourner le droit du travail",
+      "url": "https://www.tdg.ch/noel-au-quai-des-employes-denoncent-des-abus-436915348213"
+    },
+    {
+      "source": "TDG",
       "title": "Cybersécurité renforcée: Genève ferme certains services en ligne durant les Fêtes",
       "url": "https://www.tdg.ch/cyberattaques-geneve-ferme-des-sites-web-durant-les-fetes-746769179170"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Polémique en France voisine: En Haute-Savoie, les banquets controversés du Canon français affichent complet",
       "url": "https://www.tdg.ch/canon-francais-les-banquets-complets-en-haute-savoie-236562213170"
-    },
-    {
-      "source": "TDG",
-      "title": "Solidarité internationale: La Ville de Genève accorde 30’000 francs à trois projets humanitaires",
-      "url": "https://www.tdg.ch/gaza-geneve-octroie-30000-francs-daide-durgence-722274727832"
     }
   ],
-  "updated_at": "2026-12-23T16:59:11+01:00"
+  "updated_at": "2026-12-23T17:14:28+01:00"
 }
