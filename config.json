@@ -20,6 +20,16 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Solidarité internationale: La Ville de Genève accorde 30’000 francs à trois projets humanitaires",
+      "url": "https://www.tdg.ch/gaza-geneve-octroie-30000-francs-daide-durgence-722274727832"
+    },
+    {
+      "source": "TDG",
+      "title": "Transports publics genevois: Après le piratage, la boutique en ligne des TPG restera fermée jusqu’au 25 janvier",
+      "url": "https://www.tdg.ch/tpg-la-boutique-en-ligne-restera-fermee-jusquau-25-janvier-504718080347"
+    },
+    {
+      "source": "TDG",
       "title": "Gastronomie genevoise: Gérard Le Bouhec, le chef aux mille enseignes, s'en est allé",
       "url": "https://www.tdg.ch/geneve-le-chef-gerard-le-bouhec-est-decede-a-76-ans-718088610422"
     },
@@ -32,17 +42,7 @@
       "source": "TDG",
       "title": "Autoroute du Chablais: L’A412 s’offre une trêve de Noël après 65 hectares de forêt défrichés",
       "url": "https://www.tdg.ch/a412-le-chantier-de-lautoroute-en-pause-pour-les-fetes-676907791682"
-    },
-    {
-      "source": "TDG",
-      "title": "Dans des enseignes genevoises: Sur les badges des employés de Migros, des drapeaux qui interrogent",
-      "url": "https://www.tdg.ch/migros-des-drapeaux-sur-les-badges-font-debat-356268111100"
-    },
-    {
-      "source": "TDG",
-      "title": "Département de l’instruction publique: École genevoise: fronde des directeurs du Cycle et du primaire",
-      "url": "https://www.tdg.ch/geneve-les-directeurs-decoles-se-rebellent-contre-leur-chef-766447259024"
     }
   ],
-  "updated_at": "2026-12-23T12:10:28+01:00"
+  "updated_at": "2026-12-23T12:25:32+01:00"
 }
