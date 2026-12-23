@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Polémique en France voisine: En Haute-Savoie, les banquets controversés du Canon français affichent complet",
+      "url": "https://www.tdg.ch/canon-francais-les-banquets-complets-en-haute-savoie-236562213170"
+    },
+    {
+      "source": "TDG",
       "title": "Solidarité internationale: La Ville de Genève accorde 30’000 francs à trois projets humanitaires",
       "url": "https://www.tdg.ch/gaza-geneve-octroie-30000-francs-daide-durgence-722274727832"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Nouveau poste de police: Cologny veut payer 11 millions à un propriétaire au passé trouble",
       "url": "https://www.tdg.ch/cologny-un-poste-de-police-achete-a-un-homme-aux-passe-trouble-249381043481"
-    },
-    {
-      "source": "TDG",
-      "title": "Autoroute du Chablais: L’A412 s’offre une trêve de Noël après 65 hectares de forêt défrichés",
-      "url": "https://www.tdg.ch/a412-le-chantier-de-lautoroute-en-pause-pour-les-fetes-676907791682"
     }
   ],
-  "updated_at": "2026-12-23T12:25:32+01:00"
+  "updated_at": "2026-12-23T14:11:12+01:00"
 }
