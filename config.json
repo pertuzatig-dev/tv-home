@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Gastronomie genevoise: Gérard Le Bouhec, le chef aux mille enseignes, s'en est allé",
+      "url": "https://www.tdg.ch/geneve-le-chef-gerard-le-bouhec-est-decede-a-76-ans-718088610422"
+    },
+    {
+      "source": "TDG",
       "title": "Nouveau poste de police: Cologny veut payer 11 millions à un propriétaire au passé trouble",
       "url": "https://www.tdg.ch/cologny-un-poste-de-police-achete-a-un-homme-aux-passe-trouble-249381043481"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Département de l’instruction publique: École genevoise: fronde des directeurs du Cycle et du primaire",
       "url": "https://www.tdg.ch/geneve-les-directeurs-decoles-se-rebellent-contre-leur-chef-766447259024"
-    },
-    {
-      "source": "TDG",
-      "title": "Mieux intégrer le vieillissement dans la cité: Des modèles suédois pour accompagner les fragilités de la mémoire",
-      "url": "https://www.tdg.ch/demence-geneve-sinspire-des-modeles-suedois-415043818139"
     }
   ],
-  "updated_at": "2026-12-23T11:55:24+01:00"
+  "updated_at": "2026-12-23T12:10:28+01:00"
 }
