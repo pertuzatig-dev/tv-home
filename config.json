@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Nouveau poste de police: Cologny veut payer 11 millions à un propriétaire au passé trouble",
+      "url": "https://www.tdg.ch/cologny-un-poste-de-police-achete-a-un-homme-aux-passe-trouble-249381043481"
+    },
+    {
+      "source": "TDG",
       "title": "Autoroute du Chablais: L’A412 s’offre une trêve de Noël après 65 hectares de forêt défrichés",
       "url": "https://www.tdg.ch/a412-le-chantier-de-lautoroute-en-pause-pour-les-fetes-676907791682"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Mieux intégrer le vieillissement dans la cité: Des modèles suédois pour accompagner les fragilités de la mémoire",
       "url": "https://www.tdg.ch/demence-geneve-sinspire-des-modeles-suedois-415043818139"
-    },
-    {
-      "source": "TDG",
-      "title": "Santé numérique: À Genève, une IA a appelé le 144 à la place de deux patients",
-      "url": "https://www.tdg.ch/geneve-une-ia-a-appele-le-144-a-la-place-de-deux-patients-515638910296"
     }
   ],
-  "updated_at": "2026-12-23T11:25:15+01:00"
+  "updated_at": "2026-12-23T11:55:24+01:00"
 }
