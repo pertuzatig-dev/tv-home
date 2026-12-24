@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Département genevois de l’instruction publique: Pétition des collégiens pour repousser la réforme de la maturité",
+      "url": "https://www.tdg.ch/maturite-gymnasiale-des-collegiens-lancent-une-petition-824686074413"
+    },
+    {
+      "source": "TDG",
       "title": "Genève Aéroport: Fini le parking «express» gratuit: la nette hausse de tarif passe mal",
       "url": "https://www.tdg.ch/geneve-aeroport-fini-le-parking-express-gratuit-au-p2-421278057490"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Documentaire sur Gaza: Pourquoi l’Ecole genevoise a refusé qu’une classe voie ce film au cinéma",
       "url": "https://www.tdg.ch/naza-censure-dans-le-cadre-scolaire-genevois-458902654812"
-    },
-    {
-      "source": "TDG",
-      "title": "Interview de Noël: «Le seul avenir des chrétiens d’Orient, c’est de s’entendre avec leurs voisins musulmans»",
-      "url": "https://www.tdg.ch/chretiens-dorient-olivier-roy-demonte-les-idees-recues-278787389782"
     }
   ],
-  "updated_at": "2026-12-24T15:30:02+01:00"
+  "updated_at": "2026-12-24T17:16:38+01:00"
 }
