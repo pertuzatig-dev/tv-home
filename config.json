@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Social à Genève: Contre l’isolement, des seniors partagent un bon repas",
+      "url": "https://www.tdg.ch/pro-senectute-des-repas-contre-lisolement-des-seniors-558349189301"
+    },
+    {
+      "source": "TDG",
       "title": "Documentaire sur Gaza: Pourquoi l’Ecole genevoise a refusé qu’une classe voie ce film au cinéma",
       "url": "https://www.tdg.ch/naza-censure-dans-le-cadre-scolaire-genevois-458902654812"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Conflit à Genève: Des employés du marché de Noël au Quai dénoncent des pratiques douteuses",
       "url": "https://www.tdg.ch/noel-au-quai-des-employes-denoncent-des-abus-436915348213"
-    },
-    {
-      "source": "TDG",
-      "title": "Cybersécurité renforcée: Genève ferme certains services en ligne durant les Fêtes",
-      "url": "https://www.tdg.ch/cyberattaques-geneve-ferme-des-sites-web-durant-les-fetes-746769179170"
     }
   ],
-  "updated_at": "2026-12-24T07:58:45+01:00"
+  "updated_at": "2026-12-24T08:44:08+01:00"
 }
