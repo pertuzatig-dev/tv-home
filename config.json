@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Documentaire sur Gaza: L’École genevoise interdit de montrer «Naza» aux collégiens. Polémique",
+      "url": "https://www.tdg.ch/naza-censure-dans-le-cadre-scolaire-genevois-458902654812"
+    },
+    {
+      "source": "TDG",
       "title": "Interview de Noël: «Le seul avenir des chrétiens d’Orient, c’est de s’entendre avec leurs voisins musulmans»",
       "url": "https://www.tdg.ch/chretiens-dorient-olivier-roy-demonte-les-idees-recues-278787389782"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Cybersécurité renforcée: Genève ferme certains services en ligne durant les Fêtes",
       "url": "https://www.tdg.ch/cyberattaques-geneve-ferme-des-sites-web-durant-les-fetes-746769179170"
-    },
-    {
-      "source": "TDG",
-      "title": "Solidarité: Un Noël rassembleur à bord du bateau «Genève»",
-      "url": "https://www.tdg.ch/bateau-geneve-la-fete-de-noel-solidaire-attire-la-foule-190731184970"
     }
   ],
-  "updated_at": "2026-12-24T07:13:17+01:00"
+  "updated_at": "2026-12-24T07:43:34+01:00"
 }
