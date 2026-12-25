@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Mobilité à Genève: Cologny: un arrêt TPG situé à côté d’un EMS a été supprimé",
+      "url": "https://www.tdg.ch/cologny-un-arret-tpg-supprime-pres-dun-ems-inquiete-450299844350"
+    },
+    {
+      "source": "TDG",
       "title": "Nuisances urbaines à Genève: À la gare Cornavin, un nouvel éclairage met en colère des riverains",
       "url": "https://www.tdg.ch/cff-le-nouvel-eclairage-de-cornavin-irrite-les-riverains-243753843823"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Trajet de Marseille à Genève: Un chauffeur de bus BlaBlaCar testé positif à l’alcool et à la cocaïne",
       "url": "https://www.tdg.ch/blablacar-un-chauffeur-controle-positif-a-la-cocaine-441700886224"
-    },
-    {
-      "source": "TDG",
-      "title": "Social à Genève: Contre l’isolement, des seniors partagent un bon repas",
-      "url": "https://www.tdg.ch/pro-senectute-des-repas-contre-lisolement-des-seniors-558349189301"
     }
   ],
-  "updated_at": "2026-12-25T08:05:34+01:00"
+  "updated_at": "2026-12-25T09:06:06+01:00"
 }
