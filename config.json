@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "7Movies",
-    "url": "https://7movies.mn/",
-    "host": "7movies.mn",
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "host": "catflix.mov",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/naza-censure-dans-le-cadre-scolaire-genevois-458902654812"
     }
   ],
-  "updated_at": "2026-12-24T17:16:38+01:00"
+  "updated_at": "2026-12-25T01:16:10+01:00"
 }
