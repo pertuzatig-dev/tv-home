@@ -20,8 +20,13 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Accident à Genève: Un jeune motard perd la vie sur la route d’Hermance le jour de Noël",
+      "url": "https://www.tdg.ch/geneve-un-motard-de-17-ans-meurt-dans-un-accident-a-hermance-479837616895"
+    },
+    {
+      "source": "TDG",
       "title": "Horlogerie et cinéma: Cette montre genevoise que les collectionneurs ont baptisée «Clint Eastwood»",
-      "url": "https://www.tdg.ch/clint-eastwood-la-rolex-gmt-master-porte-son-nom-510484536750"
+      "url": "https://www.tdg.ch/clint-eastwood-cette-rolex-gmt-master-porte-son-nom-510484536750"
     },
     {
       "source": "TDG",
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Département genevois de l’instruction publique: Pétition des collégiens pour repousser la réforme de la maturité",
       "url": "https://www.tdg.ch/maturite-gymnasiale-des-collegiens-lancent-une-petition-824686074413"
-    },
-    {
-      "source": "TDG",
-      "title": "Genève Aéroport: Fini le parking «express» gratuit: la nette hausse de tarif passe mal",
-      "url": "https://www.tdg.ch/geneve-aeroport-fini-le-parking-express-gratuit-au-p2-421278057490"
     }
   ],
-  "updated_at": "2026-12-25T11:39:41+01:00"
+  "updated_at": "2026-12-25T20:49:19+01:00"
 }
