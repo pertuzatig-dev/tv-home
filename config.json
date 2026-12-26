@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Tribunal fédéral: Un enseignant définitivement condamné pour des messages sexuels à un ancien élève",
+      "url": "https://www.tdg.ch/tribunal-federal-un-enseignant-condamne-pour-messages-sexuels-a-un-mineur-321097231132"
+    },
+    {
+      "source": "TDG",
       "title": "Histoire des transports: Onze monuments ferroviaires inscrits au patrimoine du canton de Genève",
       "url": "https://www.tdg.ch/geneve-onze-ouvrages-ferroviaires-entrent-au-patrimoine-964210447682"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Mobilité à Genève: Cologny: un arrêt TPG situé à côté d’un EMS a été supprimé",
       "url": "https://www.tdg.ch/cologny-un-arret-tpg-supprime-pres-dun-ems-inquiete-450299844350"
-    },
-    {
-      "source": "TDG",
-      "title": "Nuisances urbaines à Genève: À la gare Cornavin, un nouvel éclairage met en colère des riverains",
-      "url": "https://www.tdg.ch/cff-le-nouvel-eclairage-de-cornavin-irrite-les-riverains-243753843823"
     }
   ],
-  "updated_at": "2026-12-26T08:25:35+01:00"
+  "updated_at": "2026-12-26T10:56:37+01:00"
 }
