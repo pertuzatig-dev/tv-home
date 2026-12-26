@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "host": "catflix.mov",
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "host": "popcornmovies.st",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/maturite-gymnasiale-des-collegiens-lancent-une-petition-824686074413"
     }
   ],
-  "updated_at": "2026-12-25T21:19:50+01:00"
+  "updated_at": "2026-12-26T01:22:45+01:00"
 }
