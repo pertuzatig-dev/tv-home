@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "La «montagne des Genevois»: La nouvelle patinoire du Salève attire du monde au-dessus du stratus",
+      "url": "https://www.tdg.ch/saleve-une-patinoire-a-1100-m-daltitude-fait-sensation-875845383861"
+    },
+    {
+      "source": "TDG",
       "title": "Tribunal fédéral: Un enseignant définitivement condamné pour des messages sexuels à un ancien élève",
       "url": "https://www.tdg.ch/tribunal-federal-un-enseignant-condamne-pour-messages-sexuels-a-un-mineur-321097231132"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Horlogerie et cinéma: Cette montre genevoise que les collectionneurs ont baptisée «Clint Eastwood»",
       "url": "https://www.tdg.ch/clint-eastwood-cette-rolex-gmt-master-porte-son-nom-510484536750"
-    },
-    {
-      "source": "TDG",
-      "title": "Mobilité à Genève: Cologny: un arrêt TPG situé à côté d’un EMS a été supprimé",
-      "url": "https://www.tdg.ch/cologny-un-arret-tpg-supprime-pres-dun-ems-inquiete-450299844350"
     }
   ],
-  "updated_at": "2026-12-26T10:56:37+01:00"
+  "updated_at": "2026-12-26T17:29:06+01:00"
 }
