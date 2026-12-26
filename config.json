@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Histoire des transports: Onze monuments ferroviaires inscrits au patrimoine du canton de Genève",
+      "url": "https://www.tdg.ch/geneve-onze-ouvrages-ferroviaires-entrent-au-patrimoine-964210447682"
+    },
+    {
+      "source": "TDG",
       "title": "Accident à Genève: Un jeune motard perd la vie sur la route d’Hermance le jour de Noël",
       "url": "https://www.tdg.ch/geneve-un-motard-de-17-ans-meurt-dans-un-accident-a-hermance-479837616895"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Nuisances urbaines à Genève: À la gare Cornavin, un nouvel éclairage met en colère des riverains",
       "url": "https://www.tdg.ch/cff-le-nouvel-eclairage-de-cornavin-irrite-les-riverains-243753843823"
-    },
-    {
-      "source": "TDG",
-      "title": "Département genevois de l’instruction publique: Pétition des collégiens pour repousser la réforme de la maturité",
-      "url": "https://www.tdg.ch/maturite-gymnasiale-des-collegiens-lancent-une-petition-824686074413"
     }
   ],
-  "updated_at": "2026-12-26T01:22:45+01:00"
+  "updated_at": "2026-12-26T08:25:35+01:00"
 }
