@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "PopcornMovies",
-    "url": "https://popcornmovies.st/",
-    "host": "popcornmovies.st",
+    "name": "Atlantic",
+    "url": "https://atlantic.st/",
+    "host": "atlantic.st",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/geneve-un-motard-de-17-ans-meurt-dans-un-accident-a-hermance-479837616895"
     }
   ],
-  "updated_at": "2026-12-26T19:45:03+01:00"
+  "updated_at": "2026-12-27T01:17:14+01:00"
 }
