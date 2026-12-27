@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Après le drame de Crans-Montana: Une dizaine d’établissements fermés en France voisine après des contrôles",
+      "url": "https://www.tdg.ch/crans-montana-la-haute-savoie-ferme-des-bars-apres-lincendie-609180283010"
+    },
+    {
+      "source": "TDG",
       "title": "Imposition des entreprises: Le difficile calcul des finances genevoises, dépendant des soubresauts du négoce",
       "url": "https://www.tdg.ch/negoce-geneve-face-au-defi-des-recettes-fiscales-fluctuantes-520031132841"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Tribunal fédéral: Un enseignant définitivement condamné pour des messages sexuels à un ancien élève",
       "url": "https://www.tdg.ch/tribunal-federal-un-enseignant-condamne-pour-messages-sexuels-a-un-mineur-321097231132"
-    },
-    {
-      "source": "TDG",
-      "title": "Histoire des transports: Onze monuments ferroviaires inscrits au patrimoine du canton de Genève",
-      "url": "https://www.tdg.ch/geneve-onze-ouvrages-ferroviaires-entrent-au-patrimoine-964210447682"
     }
   ],
-  "updated_at": "2026-12-27T11:36:10+01:00"
+  "updated_at": "2026-12-27T19:15:20+01:00"
 }
