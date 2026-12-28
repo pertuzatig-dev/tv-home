@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Justice genevoise: L’ex-employé de Chopard qui volait son employeur sera jugé en février",
+      "url": "https://www.tdg.ch/chopard-un-ex-employe-accuse-davoir-vole-250-pieces-en-treize-ans-123197705233"
+    },
+    {
+      "source": "TDG",
       "title": "Vie pratique: Tout ce qui change en France voisine dès ce 1er janvier 2027",
       "url": "https://www.tdg.ch/france-voisine-ce-qui-change-des-janvier-2027-826661927627"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Rétrospectives 2026: Aînés dépouillés, montres arrachées, villas braquées: 2026, une année sous tension",
       "url": "https://www.tdg.ch/geneve-les-faits-divers-marquants-de-lannee-2026-211519227796"
-    },
-    {
-      "source": "TDG",
-      "title": "Contrôles en France voisine: Après Crans-Montana, la Haute-Savoie ferme une dizaine d’établissements",
-      "url": "https://www.tdg.ch/crans-montana-la-haute-savoie-ferme-des-bars-apres-lincendie-609180283010"
     }
   ],
-  "updated_at": "2026-12-28T11:06:45+01:00"
+  "updated_at": "2026-12-28T16:54:10+01:00"
 }
