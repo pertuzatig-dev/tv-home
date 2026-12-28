@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Vie pratique: Tout ce qui change en France voisine dès ce 1er janvier 2027",
+      "url": "https://www.tdg.ch/france-voisine-ce-qui-change-des-janvier-2027-826661927627"
+    },
+    {
+      "source": "TDG",
       "title": "Parlons cash: 2026, une année mouvementée sous le signe du franc fort",
       "url": "https://www.tdg.ch/franc-suisse-une-annee-2026-volatile-mais-sans-rupture-165105816198"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Contrôles en France voisine: Après Crans-Montana, la Haute-Savoie ferme une dizaine d’établissements",
       "url": "https://www.tdg.ch/crans-montana-la-haute-savoie-ferme-des-bars-apres-lincendie-609180283010"
-    },
-    {
-      "source": "TDG",
-      "title": "Imposition des entreprises: Le difficile calcul des finances genevoises, dépendant des soubresauts du négoce",
-      "url": "https://www.tdg.ch/negoce-geneve-face-au-defi-des-recettes-fiscales-fluctuantes-520031132841"
     }
   ],
-  "updated_at": "2026-12-28T10:06:21+01:00"
+  "updated_at": "2026-12-28T11:06:45+01:00"
 }
