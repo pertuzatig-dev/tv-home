@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Dessin du 29 décembre: Les États-Unis frappent Cuba",
+      "url": "https://www.tdg.ch/cuba-les-etats-unis-frappent-lile-dans-un-nouveau-dessin-993756515260"
+    },
+    {
+      "source": "TDG",
       "title": "Justice genevoise: L’ex-employé de Chopard qui volait son employeur sera jugé en février",
       "url": "https://www.tdg.ch/chopard-un-ex-employe-accuse-davoir-vole-250-pieces-en-treize-ans-123197705233"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Fiscalité transfrontalière: Salaires et télétravail des frontaliers: ce que le fisc français saura dès 2027",
       "url": "https://www.tdg.ch/frontaliers-ce-que-la-suisse-transmettra-au-fisc-francais-845940948843"
-    },
-    {
-      "source": "TDG",
-      "title": "Rétrospectives 2026: Aînés dépouillés, montres arrachées, villas braquées: 2026, une année sous tension",
-      "url": "https://www.tdg.ch/geneve-les-faits-divers-marquants-de-lannee-2026-211519227796"
     }
   ],
-  "updated_at": "2026-12-28T16:54:10+01:00"
+  "updated_at": "2026-12-28T18:24:49+01:00"
 }
