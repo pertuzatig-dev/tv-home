@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Stationnement à Genève: Déposer ou récupérer un proche à l’aéroport est désormais payant dès la première minute",
+      "url": "https://www.tdg.ch/geneve-aeroport-le-parking-p2-devient-payant-des-la-premiere-minute-386177771627"
+    },
+    {
+      "source": "TDG",
       "title": "Justice genevoise: Home-jacking à Onex: le profil et la version des deux prévenus",
       "url": "https://www.tdg.ch/home-jacking-a-onex-le-profil-et-la-version-des-detenus-166777830126"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Dessin du 29 décembre: Les États-Unis frappent Cuba",
       "url": "https://www.tdg.ch/cuba-les-etats-unis-frappent-lile-dans-un-nouveau-dessin-993756515260"
-    },
-    {
-      "source": "TDG",
-      "title": "Justice genevoise: L’ex-employé de Chopard qui volait son employeur sera jugé en février",
-      "url": "https://www.tdg.ch/chopard-un-ex-employe-accuse-davoir-vole-250-pieces-en-treize-ans-123197705233"
     }
   ],
-  "updated_at": "2026-12-29T07:29:59+01:00"
+  "updated_at": "2026-12-29T10:31:11+01:00"
 }
