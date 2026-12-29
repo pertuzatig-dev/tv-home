@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Drame de Crans-Montana: «Devant la scène apocalyptique, j’étais en état de sidération»",
+      "url": "https://www.tdg.ch/constellation-un-medecin-des-hug-publie-un-livre-sur-la-tragedie-851237847868"
+    },
+    {
+      "source": "TDG",
       "title": "Dessin du 29 décembre: Les États-Unis frappent Cuba",
       "url": "https://www.tdg.ch/cuba-les-etats-unis-frappent-lile-dans-un-nouveau-dessin-993756515260"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Parlons cash: 2026, une année mouvementée sous le signe du franc fort",
       "url": "https://www.tdg.ch/franc-suisse-une-annee-2026-volatile-mais-sans-rupture-165105816198"
-    },
-    {
-      "source": "TDG",
-      "title": "Fiscalité transfrontalière: Salaires et télétravail des frontaliers: ce que le fisc français saura dès 2027",
-      "url": "https://www.tdg.ch/frontaliers-ce-que-la-suisse-transmettra-au-fisc-francais-845940948843"
     }
   ],
-  "updated_at": "2026-12-29T01:27:33+01:00"
+  "updated_at": "2026-12-29T06:44:33+01:00"
 }
