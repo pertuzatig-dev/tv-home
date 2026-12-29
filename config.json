@@ -20,6 +20,16 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Reportage: Le marché de Noël plie bagage quand les Genevois et les touristes sont en vacances",
+      "url": "https://www.tdg.ch/geneve-marche-de-noel-ferme-quand-les-conges-debutent-389271910190"
+    },
+    {
+      "source": "TDG",
+      "title": "Conseil d’État genevois 2028: Carole-Anne Kast brigue un nouveau mandat à Genève en 2028",
+      "url": "https://www.tdg.ch/carole-anne-kast-la-ministre-genevoise-vise-sa-reelection-258789328878"
+    },
+    {
+      "source": "TDG",
       "title": "Incendie de Crans-Montana: Un rassemblement en mémoire des victimes aura lieu à Genève",
       "url": "https://www.tdg.ch/hommage-un-rassemblement-commemoratif-prevu-a-geneve-pour-les-victimes-de-crans-montana-608602188658"
     },
@@ -32,17 +42,7 @@
       "source": "TDG",
       "title": "Justice genevoise: Home-jacking à Onex: le profil et la version des deux prévenus",
       "url": "https://www.tdg.ch/home-jacking-a-onex-le-profil-et-la-version-des-detenus-166777830126"
-    },
-    {
-      "source": "TDG",
-      "title": "Nations Unies en crise: «Après les effectifs, ce sont désormais les salaires qui sont visés»",
-      "url": "https://www.tdg.ch/onu-apres-les-effectifs-les-salaires-sont-vises-746293901905"
-    },
-    {
-      "source": "TDG",
-      "title": "Drame de Crans-Montana: «Devant la scène apocalyptique, j’étais en état de sidération»",
-      "url": "https://www.tdg.ch/constellation-un-medecin-des-hug-publie-un-livre-sur-la-tragedie-851237847868"
     }
   ],
-  "updated_at": "2026-12-29T11:01:27+01:00"
+  "updated_at": "2026-12-29T12:02:00+01:00"
 }
