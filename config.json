@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Cyberattaques dopées à l’IA: Numérisation des services: l’État de Genève se met en stand-by",
+      "url": "https://www.tdg.ch/cyberattaques-geneve-met-ses-services-en-ligne-en-pause-411759657500"
+    },
+    {
+      "source": "TDG",
       "title": "Reportage: Le marché de Noël plie bagage quand les Genevois et les touristes sont en vacances",
       "url": "https://www.tdg.ch/geneve-marche-de-noel-ferme-quand-les-conges-debutent-389271910190"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Stationnement à Genève: Déposer ou récupérer un proche à l’aéroport est désormais payant dès la première minute",
       "url": "https://www.tdg.ch/geneve-aeroport-le-parking-p2-devient-payant-des-la-premiere-minute-386177771627"
-    },
-    {
-      "source": "TDG",
-      "title": "Justice genevoise: Home-jacking à Onex: le profil et la version des deux prévenus",
-      "url": "https://www.tdg.ch/home-jacking-a-onex-le-profil-et-la-version-des-detenus-166777830126"
     }
   ],
-  "updated_at": "2026-12-29T12:17:11+01:00"
+  "updated_at": "2026-12-29T18:34:32+01:00"
 }
