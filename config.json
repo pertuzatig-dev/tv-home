@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Incendie de Crans-Montana: Un rassemblement en mémoire des victimes aura lieu à Genève",
+      "url": "https://www.tdg.ch/hommage-un-rassemblement-commemoratif-prevu-a-geneve-pour-les-victimes-de-crans-montana-608602188658"
+    },
+    {
+      "source": "TDG",
       "title": "Stationnement à Genève: Déposer ou récupérer un proche à l’aéroport est désormais payant dès la première minute",
       "url": "https://www.tdg.ch/geneve-aeroport-le-parking-p2-devient-payant-des-la-premiere-minute-386177771627"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Drame de Crans-Montana: «Devant la scène apocalyptique, j’étais en état de sidération»",
       "url": "https://www.tdg.ch/constellation-un-medecin-des-hug-publie-un-livre-sur-la-tragedie-851237847868"
-    },
-    {
-      "source": "TDG",
-      "title": "Dessin du 29 décembre: Les États-Unis frappent Cuba",
-      "url": "https://www.tdg.ch/cuba-les-etats-unis-frappent-lile-dans-un-nouveau-dessin-993756515260"
     }
   ],
-  "updated_at": "2026-12-29T10:31:11+01:00"
+  "updated_at": "2026-12-29T11:01:27+01:00"
 }
