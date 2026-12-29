@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "ShuttleTV",
-    "url": "https://shuttletv.pk/",
-    "host": "shuttletv.pk",
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
+    "host": "sweetfox.st",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/frontaliers-ce-que-la-suisse-transmettra-au-fisc-francais-845940948843"
     }
   ],
-  "updated_at": "2026-12-28T18:24:49+01:00"
+  "updated_at": "2026-12-29T01:27:33+01:00"
 }
