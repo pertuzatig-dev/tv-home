@@ -20,6 +20,16 @@
   "news": [
     {
       "source": "TDG",
+      "title": "L’IA, une menace pour l’humanité?: «Cessons d’être fascinés par l’intelligence artificielle, comme des lapins pris dans des phares»",
+      "url": "https://www.tdg.ch/intelligence-artificielle-nous-sommes-des-lapins-pris-dans-les-phares-937324404860"
+    },
+    {
+      "source": "TDG",
+      "title": "L’éditorial: Intelligence artificielle, le grand défi",
+      "url": "https://www.tdg.ch/editorial-intelligence-artificielle-le-grand-defi-756090358427"
+    },
+    {
+      "source": "TDG",
       "title": "Cyberattaques dopées à l’IA: Numérisation des services: l’État de Genève se met en stand-by",
       "url": "https://www.tdg.ch/cyberattaques-geneve-met-ses-services-en-ligne-en-pause-411759657500"
     },
@@ -32,17 +42,7 @@
       "source": "TDG",
       "title": "Politique genevoise: Carole-Anne Kast brigue un nouveau mandat au Conseil d’État en 2028",
       "url": "https://www.tdg.ch/carole-anne-kast-la-ministre-genevoise-vise-sa-reelection-258789328878"
-    },
-    {
-      "source": "TDG",
-      "title": "Incendie de Crans-Montana: Un rassemblement en mémoire des victimes aura lieu à Genève",
-      "url": "https://www.tdg.ch/hommage-un-rassemblement-commemoratif-prevu-a-geneve-pour-les-victimes-de-crans-montana-608602188658"
-    },
-    {
-      "source": "TDG",
-      "title": "Stationnement à Genève: Déposer ou récupérer un proche à l’aéroport est désormais payant dès la première minute",
-      "url": "https://www.tdg.ch/geneve-aeroport-le-parking-p2-devient-payant-des-la-premiere-minute-386177771627"
     }
   ],
-  "updated_at": "2026-12-30T01:28:01+01:00"
+  "updated_at": "2026-12-30T06:45:17+01:00"
 }
