@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Canton de Genève: L’État retire à Péclôt 13 la gestion de la fourrière à vélos",
+      "url": "https://www.tdg.ch/peclot-13-geneve-met-fin-a-la-fourriere-a-velos-876893313241"
+    },
+    {
+      "source": "TDG",
       "title": "Rétrospective politique: L’année où la crise du logement est devenue incandescente",
       "url": "https://www.tdg.ch/geneve-2026-lannee-ou-la-crise-du-logement-a-explose-651415429473"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "L’éditorial: Intelligence artificielle, le grand défi",
       "url": "https://www.tdg.ch/editorial-intelligence-artificielle-le-grand-defi-756090358427"
-    },
-    {
-      "source": "TDG",
-      "title": "Cyberattaques dopées à l’IA: Numérisation des services: l’État de Genève se met en stand-by",
-      "url": "https://www.tdg.ch/cyberattaques-geneve-met-ses-services-en-ligne-en-pause-411759657500"
     }
   ],
-  "updated_at": "2026-12-30T07:30:42+01:00"
+  "updated_at": "2026-12-30T15:48:48+01:00"
 }
