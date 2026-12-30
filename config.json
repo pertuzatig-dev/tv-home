@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Rétrospective politique: L’année où la crise du logement est devenue incandescente",
+      "url": "https://www.tdg.ch/geneve-2026-lannee-ou-la-crise-du-logement-a-explose-651415429473"
+    },
+    {
+      "source": "TDG",
       "title": "Rétrospective municipale: De la Comédie aux crèches, une année mouvementée en Ville",
       "url": "https://www.tdg.ch/geneve-une-annee-2026-marquee-par-les-crises-culturelles-931039265158"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Cyberattaques dopées à l’IA: Numérisation des services: l’État de Genève se met en stand-by",
       "url": "https://www.tdg.ch/cyberattaques-geneve-met-ses-services-en-ligne-en-pause-411759657500"
-    },
-    {
-      "source": "TDG",
-      "title": "Reportage: Le marché de Noël plie bagage quand les Genevois et les touristes sont en vacances",
-      "url": "https://www.tdg.ch/geneve-marche-de-noel-ferme-quand-les-conges-debutent-389271910190"
     }
   ],
-  "updated_at": "2026-12-30T07:00:28+01:00"
+  "updated_at": "2026-12-30T07:30:42+01:00"
 }
