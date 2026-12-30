@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "SweetFox",
-    "url": "https://sweetfox.st/",
-    "host": "sweetfox.st",
+    "name": "FlyStream",
+    "url": "https://flystream.net/",
+    "host": "flystream.net",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/geneve-aeroport-le-parking-p2-devient-payant-des-la-premiere-minute-386177771627"
     }
   ],
-  "updated_at": "2026-12-29T18:34:32+01:00"
+  "updated_at": "2026-12-30T01:28:01+01:00"
 }
