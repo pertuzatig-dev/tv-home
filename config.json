@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Malgré les alertes santé: Genève refuse d’interdire l’usage des lacrymogènes à sa police",
+      "url": "https://www.tdg.ch/geneve-le-conseil-detat-ne-dit-pas-non-au-gaz-lacrymogene-648402746224"
+    },
+    {
+      "source": "TDG",
       "title": "Réveillon sur la rade: Où fêter le 31 décembre à Genève, du matin jusqu’au bout de la nuit?",
       "url": "https://www.tdg.ch/geneve-la-restauration-se-celebre-le-31-decembre-en-ville-502073824026"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Rétrospective municipale: De la Comédie aux crèches, une année mouvementée en Ville",
       "url": "https://www.tdg.ch/geneve-une-annee-2026-marquee-par-les-crises-culturelles-931039265158"
-    },
-    {
-      "source": "TDG",
-      "title": "Une menace pour l’humanité?: «Cessons d’être fascinés par l’IA comme des lapins pris dans des phares»",
-      "url": "https://www.tdg.ch/intelligence-artificielle-nous-sommes-des-lapins-pris-dans-les-phares-937324404860"
     }
   ],
-  "updated_at": "2026-12-30T16:34:09+01:00"
+  "updated_at": "2026-12-30T19:35:20+01:00"
 }
