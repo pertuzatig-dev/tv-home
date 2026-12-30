@@ -20,7 +20,12 @@
   "news": [
     {
       "source": "TDG",
-      "title": "L’IA, une menace pour l’humanité?: «Cessons d’être fascinés par l’intelligence artificielle, comme des lapins pris dans des phares»",
+      "title": "Rétrospective municipale: De la Comédie aux crèches, une année mouvementée en Ville",
+      "url": "https://www.tdg.ch/geneve-une-annee-2026-marquee-par-les-crises-culturelles-931039265158"
+    },
+    {
+      "source": "TDG",
+      "title": "Une menace pour l’humanité?: «Cessons d’être fascinés par l’IA comme des lapins pris dans des phares»",
       "url": "https://www.tdg.ch/intelligence-artificielle-nous-sommes-des-lapins-pris-dans-les-phares-937324404860"
     },
     {
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Reportage: Le marché de Noël plie bagage quand les Genevois et les touristes sont en vacances",
       "url": "https://www.tdg.ch/geneve-marche-de-noel-ferme-quand-les-conges-debutent-389271910190"
-    },
-    {
-      "source": "TDG",
-      "title": "Politique genevoise: Carole-Anne Kast brigue un nouveau mandat au Conseil d’État en 2028",
-      "url": "https://www.tdg.ch/carole-anne-kast-la-ministre-genevoise-vise-sa-reelection-258789328878"
     }
   ],
-  "updated_at": "2026-12-30T06:45:17+01:00"
+  "updated_at": "2026-12-30T07:00:28+01:00"
 }
