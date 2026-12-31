@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "FlyStream",
-    "url": "https://flystream.net/",
-    "host": "flystream.net",
+    "name": "CineLite",
+    "url": "https://cinelite.st/",
+    "host": "cinelite.st",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -20,29 +20,29 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Gastronomie genevoise: Pourquoi le restaurant du parc des Eaux-Vives est-il fermé sept mois par an?",
+      "url": "https://www.tdg.ch/eaux-vives-pourquoi-le-restaurant-nouvre-que-5-mois-par-an-298608547921"
+    },
+    {
+      "source": "TDG",
+      "title": "Rétrospective 2026: Du G7 aux fusillades, une année sous tension aux portes de Genève",
+      "url": "https://www.tdg.ch/france-voisine-une-annee-entre-fete-du-tram-et-violences-206072409893"
+    },
+    {
+      "source": "TDG",
+      "title": "Quarante ans d’histoire: Pictet, la plus japonaise des banques suisses",
+      "url": "https://www.tdg.ch/pictet-comment-la-banque-genevoise-a-conquis-le-japon-962796335964"
+    },
+    {
+      "source": "TDG",
+      "title": "Rétrospective 2026: (Re)découvrez ces douze articles qui vous ont marqués cette année",
+      "url": "https://www.tdg.ch/retrospective-les-articles-qui-vous-ont-marques-en-2026-733596659790"
+    },
+    {
+      "source": "TDG",
       "title": "Manifestation patriotique: On tire sur la Treille pour fêter la Restauration",
       "url": "https://www.tdg.ch/geneve-la-restauration-de-1813-est-celebree-sur-la-treille-972008381470"
-    },
-    {
-      "source": "TDG",
-      "title": "Troubles gynécologiques signalés: Genève maintient les gaz lacrymogènes malgré des témoignages inquiétants",
-      "url": "https://www.tdg.ch/geneve-le-conseil-detat-ne-dit-pas-non-au-gaz-lacrymogene-648402746224"
-    },
-    {
-      "source": "TDG",
-      "title": "Réveillon sur la rade: Où fêter le 31 décembre à Genève, du matin jusqu’au bout de la nuit?",
-      "url": "https://www.tdg.ch/geneve-la-restauration-se-celebre-le-31-decembre-en-ville-502073824026"
-    },
-    {
-      "source": "TDG",
-      "title": "Grand Conseil: Genève met fin à vingt ans de collaboration pour la fourrière à vélos, sans explication",
-      "url": "https://www.tdg.ch/peclot-13-geneve-met-fin-a-la-fourriere-a-velos-876893313241"
-    },
-    {
-      "source": "TDG",
-      "title": "Rétrospective politique: L’année où la crise du logement est devenue incandescente",
-      "url": "https://www.tdg.ch/geneve-2026-lannee-ou-la-crise-du-logement-a-explose-651415429473"
     }
   ],
-  "updated_at": "2026-12-30T19:50:32+01:00"
+  "updated_at": "2026-12-31T09:57:34+01:00"
 }
