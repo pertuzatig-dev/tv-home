@@ -20,6 +20,16 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Réveillon sur la rade: Genève annule la fête du 31 décembre et le feu d’artifice",
+      "url": "https://www.tdg.ch/geneve-la-ville-annule-le-feu-dartifice-du-reveillon-110479166357"
+    },
+    {
+      "source": "TDG",
+      "title": "Festivités du 31 décembre: Sous les rafales, Genève fait tonner sa mémoire",
+      "url": "https://www.tdg.ch/restauration-geneve-commemore-le-depart-des-troupes-de-1813-610048025134"
+    },
+    {
+      "source": "TDG",
       "title": "Changements en 2027: L’IMAD augmente le prix de quatre services dès le 1ᵉʳ janvier, et ça se paie cher",
       "url": "https://www.tdg.ch/imad-quatre-prestations-a-domicile-augmentent-des-janvier-437931483709"
     },
@@ -32,17 +42,7 @@
       "source": "TDG",
       "title": "Rétrospective 2026: Du G7 aux fusillades, une année sous tension aux portes de Genève",
       "url": "https://www.tdg.ch/france-voisine-une-annee-entre-fete-du-tram-et-violences-206072409893"
-    },
-    {
-      "source": "TDG",
-      "title": "Quarante ans d’histoire: Pictet, la plus japonaise des banques suisses",
-      "url": "https://www.tdg.ch/pictet-comment-la-banque-genevoise-a-conquis-le-japon-962796335964"
-    },
-    {
-      "source": "TDG",
-      "title": "Rétrospective 2026: (Re)découvrez ces douze articles qui vous ont marqués cette année",
-      "url": "https://www.tdg.ch/retrospective-les-articles-qui-vous-ont-marques-en-2026-733596659790"
     }
   ],
-  "updated_at": "2026-12-31T10:44:45+01:00"
+  "updated_at": "2026-12-31T16:47:14+01:00"
 }
