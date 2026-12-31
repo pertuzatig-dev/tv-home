@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Changements en 2027: Quatre prestations de l’IMAD coûteront plus cher dès le 1ᵉʳ janvier",
+      "url": "https://www.tdg.ch/imad-quatre-prestations-a-domicile-augmentent-des-janvier-437931483709"
+    },
+    {
+      "source": "TDG",
       "title": "Gastronomie genevoise: Pourquoi le restaurant du parc des Eaux-Vives est-il fermé sept mois par an?",
       "url": "https://www.tdg.ch/eaux-vives-pourquoi-le-restaurant-nouvre-que-5-mois-par-an-298608547921"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Rétrospective 2026: (Re)découvrez ces douze articles qui vous ont marqués cette année",
       "url": "https://www.tdg.ch/retrospective-les-articles-qui-vous-ont-marques-en-2026-733596659790"
-    },
-    {
-      "source": "TDG",
-      "title": "Manifestation patriotique: On tire sur la Treille pour fêter la Restauration",
-      "url": "https://www.tdg.ch/geneve-la-restauration-de-1813-est-celebree-sur-la-treille-972008381470"
     }
   ],
-  "updated_at": "2026-12-31T09:57:34+01:00"
+  "updated_at": "2026-12-31T10:29:36+01:00"
 }
