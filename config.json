@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "CineLite",
-    "url": "https://cinelite.st/",
-    "host": "cinelite.st",
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "host": "vivarium.st",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/france-voisine-une-annee-entre-fete-du-tram-et-violences-206072409893"
     }
   ],
-  "updated_at": "2026-12-31T16:47:14+01:00"
+  "updated_at": "2027-01-01T01:20:30+01:00"
 }
