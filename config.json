@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Entrepreneuriat genevois: Melody Sirman transforme ses galères de randonneuse en business",
+      "url": "https://www.tdg.ch/alpibreak-la-premiere-marque-suisse-de-plats-lyophilises-136231383977"
+    },
+    {
+      "source": "TDG",
       "title": "Naissance à Genève: Bienvenue à Marco, né peu après minuit, premier bébé de 2027",
       "url": "https://www.tdg.ch/hug-marco-est-le-premier-bebe-de-2027-ne-a-la-maternite-775484541964"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Festivités du 31 décembre: Sous les rafales, Genève fait tonner sa mémoire",
       "url": "https://www.tdg.ch/restauration-geneve-commemore-le-depart-des-troupes-de-1813-610048025134"
-    },
-    {
-      "source": "TDG",
-      "title": "Changements en 2027: L’IMAD augmente le prix de quatre services dès le 1ᵉʳ janvier, et ça se paie cher",
-      "url": "https://www.tdg.ch/imad-quatre-prestations-a-domicile-augmentent-des-janvier-437931483709"
     }
   ],
-  "updated_at": "2027-01-02T01:15:00+01:00"
+  "updated_at": "2027-01-02T08:02:37+01:00"
 }
