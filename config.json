@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Aéroport de Genève: Cointrin vit un des jours les plus chargés de l’année",
+      "url": "https://www.tdg.ch/geneve-aeroport-78000-passagers-attendus-ce-samedi-2-janvier-529065940878"
+    },
+    {
+      "source": "TDG",
       "title": "Grand Genève: Une agente municipale tuée chez elle, à Annemasse, dans la nuit du réveillon",
       "url": "https://www.tdg.ch/annemasse-une-policiere-municipale-est-tuee-a-son-domicile-952289392747"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Entrepreneuriat genevois: Melody Sirman transforme ses galères de randonneuse en business",
       "url": "https://www.tdg.ch/alpibreak-la-premiere-marque-suisse-de-plats-lyophilises-136231383977"
-    },
-    {
-      "source": "TDG",
-      "title": "Naissance à Genève: Bienvenue à Marco, né peu après minuit, premier bébé de 2027",
-      "url": "https://www.tdg.ch/hug-marco-est-le-premier-bebe-de-2027-ne-a-la-maternite-775484541964"
     }
   ],
-  "updated_at": "2027-01-02T15:20:56+01:00"
+  "updated_at": "2027-01-02T18:37:08+01:00"
 }
