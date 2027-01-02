@@ -1,8 +1,8 @@
 {
   "streaming": {
-    "name": "Vivarium",
-    "url": "https://vivarium.st/",
-    "host": "vivarium.st",
+    "name": "ArrowTV",
+    "url": "https://arrowtv.net/",
+    "host": "arrowtv.net",
     "listed_on": "https://fmhy.net/video#streaming-sites"
   },
   "onepiece": {
@@ -44,5 +44,5 @@
       "url": "https://www.tdg.ch/imad-quatre-prestations-a-domicile-augmentent-des-janvier-437931483709"
     }
   ],
-  "updated_at": "2027-01-01T16:11:25+01:00"
+  "updated_at": "2027-01-02T01:15:00+01:00"
 }
