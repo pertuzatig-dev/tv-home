@@ -20,6 +20,11 @@
   "news": [
     {
       "source": "TDG",
+      "title": "Trafic aérien perturbé: Des pannes radio réduisent le trafic dans l’ouest de la Suisse",
+      "url": "https://www.tdg.ch/skyguide-des-pannes-radio-perturbent-les-vols-a-geneve-795463628730"
+    },
+    {
+      "source": "TDG",
       "title": "Entrepreneuriat genevois: Melody Sirman transforme ses galères de randonneuse en business",
       "url": "https://www.tdg.ch/alpibreak-la-premiere-marque-suisse-de-plats-lyophilises-136231383977"
     },
@@ -37,12 +42,7 @@
       "source": "TDG",
       "title": "Réveillon sur la rade: Genève annule la fête du 31 décembre et le feu d’artifice",
       "url": "https://www.tdg.ch/geneve-la-ville-annule-le-feu-dartifice-du-reveillon-110479166357"
-    },
-    {
-      "source": "TDG",
-      "title": "Festivités du 31 décembre: Sous les rafales, Genève fait tonner sa mémoire",
-      "url": "https://www.tdg.ch/restauration-geneve-commemore-le-depart-des-troupes-de-1813-610048025134"
     }
   ],
-  "updated_at": "2027-01-02T08:02:37+01:00"
+  "updated_at": "2027-01-02T10:18:32+01:00"
 }
